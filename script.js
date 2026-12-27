@@ -6,9 +6,13 @@ function firstChar(text) {
 			char=text[i];
 			return char;
 		}
+		else if(text[i]>='a' && text[i]<='z'){
+			char=text[i];
+			return char;
+		}
 	}
 	for(i=0;i<text.length;i++){
-		if(text[i]===' ' || text[i]===''){
+		if(text[i]===' ' || text[i]==='' || text[i]){
 			char=text[i];
 			return char;
 		}
