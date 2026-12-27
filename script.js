@@ -1,14 +1,16 @@
 function firstChar(text) {
   // your code here
-	let i;
+	let i,char;
 	for(i=0;i<text.length;i++){
 		if(text[i]>='A' && text[i]<='Z'){
-			return text[i];
+			char='text[i]';
+			return char;
 		}
 	}
 	for(i=0;i<text.length;i++){
 		if(text[i]===' ' || text[i]===''){
-			return text[i];
+			char='text[i]';
+			return char;
 		}
 	}
 }
