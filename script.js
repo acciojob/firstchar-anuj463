@@ -2,12 +2,12 @@ function firstChar(text) {
   // your code here
 	let i,char;
 	for(i=0;i<text.length;i++){
-		if(text[i]>='A' && text[i]<='Z'){
-			char=text[i];
+		if(text[i+1]>='A' && text[i+1]<='Z'){
+			char=text[i+1];
 			return char;
 		}
-		else if(text[i]>='a' && text[i]<='z'){
-			char=text[i];
+		else if(text[i+1]>='a' && text[i+1]<='z'){
+			char=text[i+1];
 			return char;
 		}
 	}
