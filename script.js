@@ -3,13 +3,13 @@ function firstChar(text) {
 	let i,char;
 	for(i=0;i<text.length;i++){
 		if(text[i]>='A' && text[i]<='Z'){
-			char='text[i]';
+			char=text[i];
 			return char;
 		}
 	}
 	for(i=0;i<text.length;i++){
 		if(text[i]===' ' || text[i]===''){
-			char='text[i]';
+			char=text[i];
 			return char;
 		}
 	}
